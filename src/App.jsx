@@ -1,20 +1,20 @@
-import Header from './Head.jsx'
-import Student from './Student.jsx'
-import List from './List.jsx'
-import Button from './Button.jsx'
-import UseState  from './UseState.jsx'
-import ColorPick from './ColorPick.jsx'
-import TodoList from './TodoList.jsx'
-import Clocker from './clock.jsx'
-import StopWatch from './StopWatch.jsx'
+import { Link } from 'react-router-dom';
+import Header from './components/header/header'
 import 'bootstrap/dist/css/bootstrap.min.css';
-import Test from './Test.jsx'
 
 function App() {  
  
   return (
     <>
-    <TodoList></TodoList>
+    <Header/>
+    <div>
+      <button>
+        <Link to= "/users"> User Page</Link>
+      </button>
+      <button>
+        <Link to= "/admins">Admin Page</Link>
+      </button>
+    </div>
 
     </>
   );
