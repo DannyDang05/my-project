@@ -14,7 +14,7 @@ function App() {
  
   return (
     <>
-    <Test/>
+    <TodoList></TodoList>
 
     </>
   );
