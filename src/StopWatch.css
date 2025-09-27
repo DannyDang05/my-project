@@ -1,0 +1,39 @@
+.time{
+    color: white;
+    font-size: xx-large;
+    text-shadow: 2px 2px 4px whitesmoke;
+    margin-bottom:100px;
+    text-align: center;
+}
+.stopwatchdiv{
+    margin: auto;
+    border:1px solid whitesmoke;
+    display:flex;
+    flex-direction: column;
+    width: 50vh;
+    height: 50vh;
+    padding-top: 50px;
+    justify-content: center;
+}
+button{
+    height: 50px;
+    width: 100px;
+    border-radius: 20px;
+    border:none;
+    font-size: medium ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.start{
+    background-color: greenyellow;
+}
+.pause{
+    background-color: orangered;
+}
+.reset{
+    background-color: deepskyblue
+}
+.allbutton{
+    justify-content: center;
+    display:flex;
+}
